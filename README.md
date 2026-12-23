@@ -1,8 +1,14 @@
 # Skyhunt
 
+By **Gabriel Karsenti** · [Explore the islands in 3D](https://gabrielkarsenti.github.io/skyhunt/)
+
+[![Block model of a floating island with trees on top and stone cliffs below](results/lead.png)](https://gabrielkarsenti.github.io/skyhunt/)
+
+**287,490 connected terrain blocks, fully detached from the ground.** Minecraft Java 26.3, seed `2612224967`, near X -896, Y 144, Z 1280. It is the largest island found in this search, 2.35 times the largest of [seven public examples](Community-comparison.md) measured the same way. It is not a claim to an all-time record. The picture is a model drawn from the measured blocks.
+
 A local search for large, detached landmasses in the default Minecraft Java 26.3 Overworld. The native scout estimates promising locations. Minecraft generates the finalists inside disposable test worlds. The laptop needs no running game, network server, GPU rental or account credentials.
 
-**Start here** — [Hunting plan](Plan.md) · [Interactive islands](Islands.html) · [All measurements](results/measured.csv)
+**Start here** — [Hunting plan](Plan.md) · [Interactive islands](https://gabrielkarsenti.github.io/skyhunt/) · [All measurements](results/measured.csv)
 
 ## Run one batch on this Mac
 

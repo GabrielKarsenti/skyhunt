@@ -1,6 +1,8 @@
 [project]
 name = "skyhunt"
 version = "1.0.0"
+description = "Searches Minecraft Java seeds for huge floating islands, then measures them block by block"
+authors = [{ name = "Gabriel Karsenti" }]
 requires-python = ">=3.12"
 dependencies = []
 

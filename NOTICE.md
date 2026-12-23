@@ -1,5 +1,7 @@
 # Sources and reproduction
 
+Skyhunt is by Gabriel Karsenti. Copyright © 2026 Gabriel Karsenti for Skyhunt's own code. The third-party code listed below belongs to its authors.
+
 This project includes the terrain code needed from [ZennithMc/SimpleSeedAnalyser](https://github.com/ZennithMc/SimpleSeedAnalyser/tree/9f74ea6fcb4215d229c93f0f3545e69a942d21c1/cubiomes_terrain), revision `9f74ea6fcb4215d229c93f0f3545e69a942d21c1`. Its repository ships the [GNU GPL v3](LICENSE) and a separate [MIT license for Cubitect's cubiomes](vendor/terrain/LICENSE_xpple_cubiomes). Both notices are included. Skyhunt's own code is provided under GPL v3. The only change inside the included vendor files enables the existing table-based gradient formula in noise.c on December 16, 2026. The unused upstream GUI, GPU and cave implementations are omitted.
 
 The separate Java verifier uses Gabriel's installed game. No game code, game artwork, textures, launch credentials or game distribution is bundled. This is an independent local tool, unaffiliated with Mojang or Microsoft. The illustration and viewer use original colors and measured coordinates.
