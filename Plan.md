@@ -74,7 +74,7 @@ After each command, copy the run name printed in Terminal. Compare the checked s
 ## Before calling a result a record
 
 - Use the largest face-connected terrain count, **coreBlocks**. Require **strictStatus** to read **isolated** and the repeat's **geometryMatches** to be true. A tree, a village building or a diagonal connection to the ground disqualifies it. See [the scoring details](README.md).
-- Keep the signed seed, interior point, both measurement files, block inventories and screenshots. Have someone else regenerate it in the same release. Confirm your camera view shows all sides. The camera commands were calculated, not tested in the interactive game.
+- Keep the signed seed, interior point, both measurement files, block inventories and screenshots. Have someone else regenerate it in the same release. Confirm your camera view shows all sides. The camera commands were calculated. The one for seed 2612224967 has been tested in Minecraft 26.3 and points at the island. The others have not been tested in the game.
 - Compare with other Java 26.3 default-generation finds using this exact metric. Ask the seedfinding community for larger examples, including any unpublished benchmarks. Until then describe it as the largest found in this search.
 
 The [evidence ZIP](Island-2612224967_-896_144_1280.zip) contains the leading island's two inventories, measurements, preview, source and checksums. It excludes usernames, local logs and game files. To create the same kind of archive for a new leader after a successful repeat, use `./hunt proof SEED X Y Z` with the interior point.
