@@ -4,11 +4,20 @@ By **Gabriel Karsenti** · [Explore the islands in 3D](https://gabrielkarsenti.g
 
 [![Block model of a floating island with trees on top and stone cliffs below](results/lead.png)](https://gabrielkarsenti.github.io/skyhunt/)
 
-**287,490 connected terrain blocks, fully detached from the ground.** Minecraft Java 26.3, seed `2612224967`, near X -896, Y 144, Z 1280. It is the largest island found in this search, 2.35 times the largest of [seven public examples](Community-comparison.md) measured the same way. It is not a claim to an all-time record. The picture is a model drawn from the measured blocks.
+**287,490 connected terrain blocks, fully detached from the ground.** Minecraft Java 26.3, seed `2612224967`, near X -896, Y 144, Z 1280. It is the largest island found in this search, 2.35 times the largest of [seven public examples](Community-comparison.md) measured the same way. It is not a claim to an all-time record. The picture above is a model drawn from the measured blocks. The screenshots [further down](#in-the-game) are from the game.
 
 A local search for large, detached landmasses in the default Minecraft Java 26.3 Overworld. The native scout estimates promising locations. Minecraft generates the finalists inside disposable test worlds. The laptop needs no running game, network server, GPU rental or account credentials.
 
 **Start here** — [Hunting plan](Plan.md) · [Interactive islands](https://gabrielkarsenti.github.io/skyhunt/) · [All measurements](results/measured.csv)
+
+## In the game
+
+[![The whole floating island in Minecraft, with trees on top and stone cliffs hanging over the sea](screenshots/1-island.jpg)](screenshots/1-island.jpg)
+
+| Open air underneath | Coordinates and seed |
+|---|---|
+| [![Sky visible between the underside of the island and the sea, with waterfalls running down](screenshots/2-gap.jpg)](screenshots/2-gap.jpg) | [![The island with the F3 screen showing Minecraft 26.3, the position and seed 2612224967](screenshots/3-coordinates-and-seed.jpg)](screenshots/3-coordinates-and-seed.jpg) |
+| Waterfalls run from the island to the sea. Under the scoring rule, plain water does not count as a connection. | Unmodified Minecraft 26.3, seen from `/tp @s -920 250 1084 0 18` in spectator mode. |
 
 ## Run one batch on this Mac
 
