@@ -1,0 +1,57 @@
+{
+  "seed": "8200001234",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:dappled_forest",
+  "anchor": [
+    3840,
+    160,
+    2176
+  ],
+  "min": [
+    3804,
+    157,
+    2136
+  ],
+  "max": [
+    3907,
+    209,
+    2220
+  ],
+  "terrainBlocks": 77630,
+  "connectedBlocks": 84795,
+  "columns": 4167,
+  "chunks": 37,
+  "diagonalContacts": 2,
+  "view": "/tp @s 3855 221 2003 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 77630,
+  "medianGap": 84,
+  "maxGap": 142,
+  "counts": {
+    "brown_mushroom": 35,
+    "coal_ore": 1092,
+    "coarse_dirt": 667,
+    "dirt": 11001,
+    "glow_lichen": 26,
+    "grass_block": 3780,
+    "gravel": 777,
+    "iron_ore": 567,
+    "leaf_litter": 580,
+    "orange_poplar_leaves": 3870,
+    "poplar_log": 415,
+    "red_poplar_leaves": 1824,
+    "red_shrub": 5,
+    "sand": 2,
+    "shelf_mushroom": 23,
+    "short_grass": 78,
+    "spruce_leaves": 106,
+    "spruce_log": 13,
+    "stone": 59744,
+    "yellow_poplar_leaves": 190
+  },
+  "sha256": "af1ca368ee19672a2dcf9a1580732cf0c7ac79e743cf52e8ae3f136e3b75e2d6",
+  "geometrySHA256": "c03cb289581dc776b5a845c9484ec15b118eb656cf4d463bee95b7b5758330e8",
+  "nativeId": "a06bd1ad1520aedcc75308e42424f165242968de7be1a64ec4c8dbb3c9991fc8"
+}

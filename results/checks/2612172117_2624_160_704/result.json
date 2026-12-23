@@ -1,0 +1,49 @@
+{
+  "seed": "2612172117",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:snowy_plains",
+  "anchor": [
+    2624,
+    160,
+    704
+  ],
+  "min": [
+    2574,
+    116,
+    680
+  ],
+  "max": [
+    2664,
+    254,
+    753
+  ],
+  "terrainBlocks": 148462,
+  "connectedBlocks": 152012,
+  "columns": 3324,
+  "chunks": 30,
+  "diagonalContacts": 2,
+  "view": "/tp @s 2619 266 512 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 148462,
+  "medianGap": 75,
+  "maxGap": 153,
+  "counts": {
+    "coal_ore": 2373,
+    "dirt": 8189,
+    "emerald_ore": 26,
+    "glow_lichen": 33,
+    "grass_block": 4450,
+    "gravel": 2651,
+    "iron_ore": 1468,
+    "short_grass": 31,
+    "snow": 3290,
+    "spruce_leaves": 182,
+    "spruce_log": 14,
+    "stone": 129305
+  },
+  "sha256": "a67534fb0e383be18f68ba9aa7d9590399ec0a08274d3c401235e8b9e7c0c5fc",
+  "geometrySHA256": "14061170a13d006dc64036ece3d60d85bd2bce815ec3f71fe61342e19b3b35cf",
+  "nativeId": "68895c07d99039226d633e5d613be1cc6ac94b54e9adf3a2be2398659617d785"
+}

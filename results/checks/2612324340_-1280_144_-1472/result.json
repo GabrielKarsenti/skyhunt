@@ -1,0 +1,53 @@
+{
+  "seed": "2612324340",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:sunflower_plains",
+  "anchor": [
+    -1280,
+    144,
+    -1472
+  ],
+  "min": [
+    -1345,
+    141,
+    -1484
+  ],
+  "max": [
+    -1242,
+    226,
+    -1359
+  ],
+  "terrainBlocks": 194726,
+  "connectedBlocks": 196152,
+  "columns": 4632,
+  "chunks": 42,
+  "diagonalContacts": 24,
+  "view": "/tp @s -1294 238 -1617 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 194726,
+  "medianGap": 97,
+  "maxGap": 155,
+  "counts": {
+    "acacia_leaves": 535,
+    "acacia_log": 92,
+    "bush": 1,
+    "coal_ore": 2884,
+    "coarse_dirt": 1524,
+    "dandelion": 3,
+    "dirt": 11188,
+    "glow_lichen": 46,
+    "grass_block": 3601,
+    "gravel": 3182,
+    "iron_ore": 1812,
+    "oak_leaves": 320,
+    "oak_log": 27,
+    "poppy": 7,
+    "short_grass": 395,
+    "stone": 170535
+  },
+  "sha256": "fc58b174da45b01cad9fe15f0fc7d223995f0fd81535ea5431b80757e70a81d4",
+  "geometrySHA256": "6a1abbfb25ea97c4798ec737b4fdaabb7b2b7c8e3ff1f628dd43de3253b3061e",
+  "nativeId": "480e0b1d0580574751bf349383664308561b586390d18ada0de2e031f7f29a63"
+}

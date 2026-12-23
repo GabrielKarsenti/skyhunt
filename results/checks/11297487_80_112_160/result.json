@@ -1,0 +1,57 @@
+{
+  "seed": "11297487",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:old_growth_pine_taiga",
+  "anchor": [
+    80,
+    112,
+    160
+  ],
+  "min": [
+    70,
+    100,
+    136
+  ],
+  "max": [
+    124,
+    192,
+    184
+  ],
+  "terrainBlocks": 42829,
+  "connectedBlocks": 44644,
+  "columns": 1393,
+  "chunks": 15,
+  "diagonalContacts": 1,
+  "view": "/tp @s 97 204 14 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 42821,
+  "medianGap": 44,
+  "maxGap": 112,
+  "counts": {
+    "andesite": 688,
+    "brown_mushroom": 27,
+    "coal_ore": 526,
+    "coarse_dirt": 303,
+    "copper_ore": 6,
+    "dead_bush": 3,
+    "dirt": 4684,
+    "fern": 98,
+    "glow_lichen": 13,
+    "granite": 37,
+    "grass_block": 180,
+    "gravel": 976,
+    "iron_ore": 197,
+    "mossy_cobblestone": 145,
+    "podzol": 1222,
+    "short_grass": 13,
+    "spruce_leaves": 1220,
+    "spruce_log": 292,
+    "stone": 34010,
+    "sweet_berry_bush": 4
+  },
+  "sha256": "35c1c20614a849ce290ee9faeb99ec98359778648af9ebba65385cc292924220",
+  "nativeId": "68895c07d99039226d633e5d613be1cc6ac94b54e9adf3a2be2398659617d785",
+  "geometrySHA256": "44bfa83fb4d6764c7a6ab6d069a1469b177cd455888088bcbceca77219ac925c"
+}

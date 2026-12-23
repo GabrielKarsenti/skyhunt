@@ -1,0 +1,84 @@
+{
+  "first": "8200000000",
+  "seeds": 8192,
+  "shortlistLength": 8,
+  "overlap": 5,
+  "runs": [
+    {
+      "run": "8200000000_8192_64_868e6d81",
+      "step": 64,
+      "mode": "wide",
+      "scoutWorkerSeconds": 37.561,
+      "candidates": 2845,
+      "strictIslands": 7,
+      "largest": 192884,
+      "atLeast150k": 1,
+      "ranked": [
+        {
+          "seed": "8200001285",
+          "blocks": 192884
+        },
+        {
+          "seed": "8200007666",
+          "blocks": 139046
+        },
+        {
+          "seed": "8200000726",
+          "blocks": 131389
+        },
+        {
+          "seed": "8200002393",
+          "blocks": 111452
+        },
+        {
+          "seed": "8200006987",
+          "blocks": 105676
+        },
+        {
+          "seed": "8200003275",
+          "blocks": 103645
+        },
+        {
+          "seed": "8200001234",
+          "blocks": 77630
+        }
+      ]
+    },
+    {
+      "run": "8200000000_8192_32_e9e3f0ef",
+      "step": 32,
+      "mode": "wide",
+      "scoutWorkerSeconds": 116.466,
+      "candidates": 10386,
+      "strictIslands": 6,
+      "largest": 192884,
+      "atLeast150k": 1,
+      "ranked": [
+        {
+          "seed": "8200001285",
+          "blocks": 192884
+        },
+        {
+          "seed": "8200007666",
+          "blocks": 139046
+        },
+        {
+          "seed": "8200000726",
+          "blocks": 131389
+        },
+        {
+          "seed": "8200002474",
+          "blocks": 112407
+        },
+        {
+          "seed": "8200002393",
+          "blocks": 111452
+        },
+        {
+          "seed": "8200006987",
+          "blocks": 105676
+        }
+      ]
+    }
+  ]
+}

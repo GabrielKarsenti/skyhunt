@@ -1,0 +1,55 @@
+{
+  "seed": "2612167877",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:old_growth_birch_forest",
+  "anchor": [
+    2816,
+    144,
+    -960
+  ],
+  "min": [
+    2797,
+    105,
+    -966
+  ],
+  "max": [
+    2854,
+    200,
+    -872
+  ],
+  "terrainBlocks": 102793,
+  "connectedBlocks": 103729,
+  "columns": 3021,
+  "chunks": 26,
+  "diagonalContacts": 10,
+  "view": "/tp @s 2825 212 -1091 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 102793,
+  "medianGap": 56,
+  "maxGap": 135,
+  "counts": {
+    "acacia_leaves": 382,
+    "acacia_log": 52,
+    "andesite": 994,
+    "birch_leaves": 107,
+    "birch_log": 14,
+    "coal_ore": 1674,
+    "coarse_dirt": 879,
+    "dirt": 6928,
+    "glow_lichen": 44,
+    "granite": 1,
+    "grass_block": 2958,
+    "gravel": 1881,
+    "iron_ore": 547,
+    "oak_leaves": 153,
+    "oak_log": 15,
+    "short_grass": 168,
+    "stone": 86931,
+    "wildflowers": 1
+  },
+  "sha256": "27f3462140f845e554744a8da9188c72c50d575b5d04c1a940166a046ad222df",
+  "geometrySHA256": "8a549491c0d07410ade7bc87262fd81dba56d7366d39513aee577f38e4276b79",
+  "nativeId": "68895c07d99039226d633e5d613be1cc6ac94b54e9adf3a2be2398659617d785"
+}

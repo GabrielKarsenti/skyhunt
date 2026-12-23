@@ -1,0 +1,52 @@
+{
+  "seed": "2612280666",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:ice_spikes",
+  "anchor": [
+    768,
+    176,
+    -448
+  ],
+  "min": [
+    718,
+    88,
+    -459
+  ],
+  "max": [
+    797,
+    219,
+    -374
+  ],
+  "terrainBlocks": 219312,
+  "connectedBlocks": 223022,
+  "columns": 4122,
+  "chunks": 29,
+  "diagonalContacts": 3,
+  "view": "/tp @s 757 231 -620 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 219312,
+  "medianGap": 59,
+  "maxGap": 140,
+  "counts": {
+    "bush": 1,
+    "coal_ore": 3191,
+    "diorite": 208,
+    "dirt": 8352,
+    "emerald_ore": 71,
+    "glow_lichen": 43,
+    "granite": 4,
+    "grass_block": 797,
+    "gravel": 10178,
+    "iron_ore": 1867,
+    "packed_ice": 2812,
+    "short_grass": 2,
+    "snow": 3664,
+    "snow_block": 1416,
+    "stone": 190416
+  },
+  "sha256": "4647675faad17bb29972a6f5178bbf1acb0783dcc4e1657b0703d69a7082fdc5",
+  "geometrySHA256": "cde8ce1d2645e476dc8be107aa28b69eb596a078c9c434f8ee6815b61af90c5f",
+  "nativeId": "480e0b1d0580574751bf349383664308561b586390d18ada0de2e031f7f29a63"
+}

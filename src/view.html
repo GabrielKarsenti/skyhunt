@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skyhunt • Island explorer</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --ink: #192c36;
+        --muted: #435a6c;
+        --accent: #185d4e;
+        --line: #d8e1e6;
+        --sky: #b9daf2;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: #fbfdfe;
+        font:
+          16px/1.45 "Avenir Next",
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      header,
+      main,
+      footer {
+        max-width: 1480px;
+        margin: auto;
+        padding: 0 4.8vw;
+      }
+      header {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      header strong {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        font-size: 24px;
+        letter-spacing: -1px;
+      }
+      header span,
+      small,
+      .sub {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 4px;
+      }
+      button,
+      select {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+      }
+      button {
+        border: none;
+        background: transparent;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      canvas:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #1265be;
+        outline-offset: 3px;
+      }
+      svg {
+        flex: none;
+      }
+      .stage {
+        display: grid;
+        grid-template-columns: minmax(0, 1.9fr) minmax(325px, 1fr);
+        overflow: hidden;
+        border-radius: 20px;
+        background: white;
+        border: 1px solid var(--line);
+      }
+      #scene {
+        background: linear-gradient(176deg, #afd3f0 0%, #d8ebf8 64%, #eef7fb 93%);
+        position: relative;
+        min-height: 505px;
+        overflow: hidden;
+        isolation: isolate;
+      }
+      canvas {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        inset: 0;
+        touch-action: none;
+        cursor: grab;
+      }
+      canvas:active {
+        cursor: grabbing;
+      }
+      #scene > span {
+        position: absolute;
+        top: 20px;
+        left: 24px;
+        pointer-events: none;
+        color: #2c4f68;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      #move {
+        position: absolute;
+        top: 18px;
+        right: 20px;
+        display: flex;
+        gap: 5px;
+      }
+      #move button,
+      .tools button {
+        border-radius: 8px;
+        line-height: 1.25;
+        background: #ffffffc9;
+        min-width: 35px;
+        min-height: 35px;
+        font-weight: 600;
+      }
+      #move button {
+        font-size: 19px;
+      }
+      .tools {
+        display: flex;
+        gap: 7px;
+        position: absolute;
+        bottom: 18px;
+        left: 20px;
+        right: 20px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .tools button {
+        font-size: 14px;
+        padding: 8px 13px;
+      }
+      .tools button[aria-pressed="true"] {
+        background: var(--ink);
+        color: white;
+      }
+      .tools small {
+        margin-left: auto;
+        color: #38586d;
+      }
+      #move button:hover,
+      .tools button:hover {
+        box-shadow: inset 0 0 0 1px var(--muted);
+      }
+      aside {
+        padding: clamp(24px, 2.8vw, 48px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(26px, 2.5vw, 36px);
+        line-height: 1.14;
+        letter-spacing: -1.2px;
+        margin: 12px 0 16px;
+      }
+      h2 {
+        font-size: 24px;
+        letter-spacing: -0.8px;
+      }
+      h3 {
+        font-size: 18px;
+      }
+      .arrows {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .arrows span {
+        margin-right: auto;
+        font-weight: 600;
+      }
+      .arrows button {
+        border: 1px solid var(--line);
+        width: 34px;
+        height: 32px;
+        border-radius: 8px;
+        font-size: 19px;
+      }
+      #score {
+        font-size: clamp(37px, 4vw, 58px);
+        font-weight: 650;
+        letter-spacing: -2px;
+        line-height: 1.15;
+        color: var(--accent);
+        font-variant-numeric: tabular-nums;
+      }
+      dl {
+        margin: 18px 0;
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 7px 12px;
+        font-size: 14px;
+      }
+      dd {
+        margin: 0;
+        font-weight: 600;
+        text-align: right;
+      }
+      dt {
+        color: var(--muted);
+      }
+      .command {
+        background: #eef3f6;
+        border-radius: 9px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        margin-top: 7px;
+        padding: 10px 12px;
+        font-size: 13px;
+        width: 100%;
+      }
+      .command code {
+        font-family: Menlo, monospace;
+        text-align: left;
+        overflow-wrap: anywhere;
+        user-select: all;
+      }
+      .command span {
+        font-weight: 600;
+        color: var(--accent);
+        font-size: 13px;
+        white-space: nowrap;
+      }
+      .command:hover,
+      .arrows button:hover,
+      select:hover {
+        background: #e1ebee;
+      }
+      #msg {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 12px;
+      }
+      #source {
+        margin-top: 12px;
+        font-size: 14px;
+      }
+      section.catalog {
+        margin: 36px 0 24px;
+      }
+      .toolbar {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: center;
+        margin-bottom: 14px;
+      }
+      select {
+        border: 1px solid var(--line);
+        padding: 8px 14px;
+        background: white;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+      .tablebox {
+        overflow: auto;
+      }
+      #runs {
+        overflow-wrap: anywhere;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: right;
+        white-space: nowrap;
+        font-size: 15px;
+        font-variant-numeric: tabular-nums;
+      }
+      th,
+      td {
+        padding: 12px 15px;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      th:first-child,
+      td:first-child,
+      th:nth-child(2),
+      td:nth-child(2) {
+        text-align: left;
+      }
+      td button {
+        font-weight: 600;
+        padding: 0;
+        text-align: left;
+      }
+      tbody tr {
+        cursor: pointer;
+      }
+      tbody tr:hover {
+        background: #ebf2f6;
+      }
+      tbody tr.active {
+        background: #e2f2ec;
+        color: #164f40;
+      }
+      footer {
+        padding-bottom: 60px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      footer p {
+        max-width: 86ch;
+        margin: 12px 0;
+      }
+      summary {
+        color: var(--ink);
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      details {
+        padding: 14px 0;
+        border-top: 1px solid var(--line);
+      }
+      @media (max-width: 850px) {
+        .stage {
+          display: block;
+        }
+        #scene {
+          min-height: clamp(350px, 55vh, 480px);
+        }
+        header {
+          height: 68px;
+        }
+        aside {
+          padding: 22px;
+        }
+        h1 {
+          margin: 8px 0;
+        }
+        dl {
+          margin: 14px 0;
+        }
+        .tools small {
+          display: none;
+        }
+        .toolbar {
+          align-items: start;
+          flex-direction: column;
+          gap: 10px;
+        }
+        header span {
+          font-size: 12px;
+          text-align: right;
+        }
+        th,
+        td {
+          padding: 10px 9px;
+        }
+        .command {
+          font-size: 12px;
+        }
+      }
+      @media (max-width: 460px) {
+        main,
+        header,
+        footer {
+          padding-left: 14px;
+          padding-right: 14px;
+        }
+        #scene > span {
+          left: 14px;
+          font-size: 12px;
+          top: 21px;
+        }
+        #move {
+          right: 12px;
+          top: 13px;
+        }
+        .tools {
+          bottom: 12px;
+          left: 12px;
+          right: 12px;
+          gap: 4px;
+        }
+        .tools button {
+          padding: 7px 10px;
+          font-size: 13px;
+        }
+        header strong {
+          font-size: 21px;
+          gap: 7px;
+        }
+        header span {
+          max-width: 165px;
+        }
+        aside {
+          padding: 18px;
+        }
+        .arrows span {
+          font-size: 13px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="#245c4b" d="M2 8h28v6h-4v4h-6v6h-5v4h-4v-8H6v-5H2Z" />
+          <path fill="#85ae62" d="M2 6h8V3h12v3h8v5H2Z" />
+          <path fill="#577485" d="M6 14h10v6h-5v-3H6Z" /></svg
+        >Skyhunt</strong
+      ><span>Java Edition 26.3 &nbsp;·&nbsp; Default Overworld</span>
+    </header>
+    <main>
+      <div class="stage">
+        <div id="scene">
+          <canvas
+            id="map"
+            aria-label="Measured island model. Drag or use the arrow keys to rotate. Use plus and minus to zoom."
+            tabindex="0"
+          ></canvas>
+          <span id="modelLabel">Measured blocks</span>
+          <div id="move">
+            <button id="less" title="Zoom out" aria-label="Zoom out">−</button
+            ><button id="more" title="Zoom in" aria-label="Zoom in">+</button
+            ><button id="reset" aria-label="Reset view" title="Reset view">↺</button>
+          </div>
+          <div class="tools">
+            <button id="angle" aria-pressed="true">Angled</button
+            ><button id="above" aria-pressed="false">Top</button
+            ><button id="below" aria-pressed="false">Underside</button
+            ><button id="bare" aria-pressed="false">Terrain only</button><small>Drag to rotate</small>
+          </div>
+        </div>
+        <aside>
+          <div class="arrows">
+            <span id="rank"></span><button id="prev" aria-label="Previous island">←</button
+            ><button id="next" aria-label="Next island">→</button>
+          </div>
+          <h1 id="title"></h1>
+          <div id="score"></div>
+          <p class="sub">Contiguous terrain blocks</p>
+          <dl id="stats"></dl>
+          <button class="command" id="seed"><code></code><span>Copy seed</span></button>
+          <button class="command" id="tp"><code></code><span>Copy /tp</span></button>
+          <p id="msg" aria-live="polite"></p>
+          <a id="source">Inspect measurement</a>
+        </aside>
+      </div>
+      <section class="catalog">
+        <div class="toolbar">
+          <div>
+            <h2>Island log</h2>
+            <p class="sub" id="summary"></p>
+          </div>
+          <select id="sort" aria-label="Order islands">
+            <option value="coreBlocks">Largest volume</option>
+            <option value="latest">Latest checks</option>
+            <option value="medianGap">Widest median gap</option>
+            <option value="top">Highest point</option>
+            <option value="near">Closest to origin</option>
+          </select>
+        </div>
+        <div class="tablebox">
+          <table>
+            <thead>
+              <tr>
+                <th>Location</th>
+                <th>Seed</th>
+                <th>Terrain blocks</th>
+                <th>Median gap</th>
+                <th>Top Y</th>
+                <th>Repeat check</th>
+              </tr>
+            </thead>
+            <tbody id="list"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <details open>
+        <summary>Visit an island</summary>
+        <p>
+          In Java Edition 26.3, create a new Creative world with commands enabled and default
+          generation. Paste the seed under World. Enter <code>/gamemode spectator</code>, then paste the
+          teleport command in chat. Use at least 16 chunks of render distance for large islands. The
+          camera position is an estimate.
+        </p>
+      </details>
+      <details>
+        <summary>What counts as detached?</summary>
+        <p>
+          The search follows every face-connected block except air, plain water and lava. The largest
+          connected group of terrain materials sets the score. A second check follows edges and corners
+          too. Only islands that stay above Y 63 in both checks appear here. Detached satellite pieces
+          never increase the score.
+        </p>
+        <p>
+          The model shows just the measured component. Colors are illustrative and every block is drawn
+          as a cube. Terrain only hides decorations, trees and structures. Width, height, depth and top
+          Y include all connected blocks. The gap measures the empty or fluid space below each occupied
+          column down to the first outside block or Y 63, whichever comes first.
+        </p>
+        <p>
+          Repeat checks regenerate a new world in a different chunk order. A geometry match means that
+          all counted terrain coordinates, volume and isolation status agreed. Materials or plants can
+          still differ. All data comes from local searches or the two public reference seeds. This is a
+          sample, with no claim to a global record.
+        </p>
+      </details>
+      <details>
+        <summary>Search history and source files</summary>
+        <p id="runs"></p>
+        <p>
+          <a href="results/measured.csv">All checks in CSV</a> &nbsp;·&nbsp;
+          <a href="README.md">Search guide</a> &nbsp;·&nbsp;
+          <a
+            href="https://www.reddit.com/r/minecraftseeds/comments/1s3y7bi/the_closest_we_can_get_to_an_aether_village/"
+            >Aether Village</a
+          >
+          &nbsp;·&nbsp;
+          <a
+            href="https://www.reddit.com/r/minecraftseeds/comments/11u0vww/mega_taiga_cove_with_large_floating_islands_seed/"
+            >Taiga Cove</a
+          >
+        </p>
+      </details>
+    </footer>
+    <script>
+      const log = __SKYDATA__;
+      const $ = (id) => document.getElementById(id),
+        fmt = (n) => n.toLocaleString("en-US"),
+        canvas = $("map");
+      const terrain = new Set(log.terrain),
+        models = log.models;
+      __SKYMESH__;
+      let yaw = 0.61,
+        pitch = 0.4,
+        zoom = 1,
+        bare = false,
+        cur = 0,
+        verts = null,
+        faces = [],
+        bounds = [],
+        order = [];
+      const gl = canvas.getContext("webgl", {
+        antialias: true,
+        alpha: true,
+        preserveDrawingBuffer: true,
+      });
+      const ctx = gl ? null : canvas.getContext("2d");
+      let program, buffer;
+      if (gl) {
+        program = gl.createProgram();
+        function shader(type, code) {
+          const s = gl.createShader(type);
+          gl.shaderSource(s, code);
+          gl.compileShader(s);
+          if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s));
+          gl.attachShader(program, s);
+        }
+        shader(
+          gl.VERTEX_SHADER,
+          "attribute vec3 p;attribute vec3 c;uniform mat3 basis;uniform vec4 transform;varying vec3 rgb;void main(){vec3 v=basis*p;gl_Position=vec4(v.xy*transform.xy+transform.zw,-v.z/1024.,1.);rgb=c;}",
+        );
+        shader(
+          gl.FRAGMENT_SHADER,
+          "precision mediump float; varying vec3 rgb; void main(){gl_FragColor=vec4(rgb,1.);}",
+        );
+        gl.linkProgram(program);
+        gl.useProgram(program);
+        gl.enable(gl.DEPTH_TEST);
+        buffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+        for (const [name, start] of [
+          ["p", 0],
+          ["c", 12],
+        ]) {
+          const a = gl.getAttribLocation(program, name);
+          gl.enableVertexAttribArray(a);
+          gl.vertexAttribPointer(a, 3, gl.FLOAT, false, 24, start);
+        }
+      }
+      function makeMesh(m) {
+        ({ verts, faces, bounds } = buildMesh(m, terrain, bare, Boolean(gl)));
+        if (gl) gl.bufferData(gl.ARRAY_BUFFER, verts, gl.STATIC_DRAW);
+      }
+      function paint() {
+        const box = canvas.getBoundingClientRect(),
+          ratio = Math.min(2, window.devicePixelRatio || 1);
+        const width = Math.round(box.width * ratio),
+          height = Math.round(box.height * ratio);
+        if (canvas.width !== width || canvas.height !== height) {
+          canvas.width = width;
+          canvas.height = height;
+        }
+        const si = Math.sin(yaw),
+          co = Math.cos(yaw),
+          sp = Math.sin(pitch),
+          cp = Math.cos(pitch);
+        let right = [co, 0, -si],
+          up = [-si * sp, cp, -co * sp],
+          forward = [si * cp, sp, co * cp];
+        let u0 = Infinity,
+          u1 = -Infinity,
+          v0 = Infinity,
+          v1 = -Infinity;
+        for (let i = 0; i < bounds.length; i += 3) {
+          let x = bounds[i],
+            y = bounds[i + 1],
+            z = bounds[i + 2],
+            u = co * x - si * z,
+            v = cp * y - sp * (si * x + co * z);
+          u0 = Math.min(u0, u);
+          u1 = Math.max(u1, u);
+          v0 = Math.min(v0, v);
+          v1 = Math.max(v1, v);
+        }
+        const fit =
+          Math.min((width - 40 * ratio) / (u1 - u0 + 2), (height - 122 * ratio) / (v1 - v0 + 2)) *
+          0.94 *
+          zoom;
+        const tx = (-(u0 + u1) * fit) / width,
+          ty = (-(v0 + v1) * fit) / height + 0.02;
+        if (gl) {
+          gl.viewport(0, 0, width, height);
+          gl.clearColor(0, 0, 0, 0);
+          gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+          gl.uniformMatrix3fv(gl.getUniformLocation(program, "basis"), false, [
+            co,
+            up[0],
+            forward[0],
+            0,
+            up[1],
+            forward[1],
+            -si,
+            up[2],
+            forward[2],
+          ]);
+          gl.uniform4f(
+            gl.getUniformLocation(program, "transform"),
+            (2 * fit) / width,
+            (2 * fit) / height,
+            tx,
+            ty,
+          );
+          gl.drawArrays(gl.TRIANGLES, 0, verts.length / 6);
+        } else {
+          const dot = (p, b) => p[0] * b[0] + p[1] * b[1] + p[2] * b[2];
+          ctx.clearRect(0, 0, width, height);
+          const visible = faces.filter((q) => forward[q.f >> 1] * (q.f & 1 ? -1 : 1) > 0);
+          visible.forEach((q) => (q.depth = dot(q.center, forward)));
+          visible.sort((a, b) => a.depth - b.depth);
+          ctx.lineWidth = 0.7;
+          for (let q of visible) {
+            ctx.beginPath();
+            for (let p of q.points)
+              ctx.lineTo(
+                ((1 + tx) * width) / 2 + fit * dot(p, right),
+                ((1 - ty) * height) / 2 - fit * dot(p, up),
+              );
+            ctx.closePath();
+            ctx.fillStyle = ctx.strokeStyle =
+              "rgb(" +
+              q.points[0]
+                .slice(3)
+                .map((v) => Math.round(v * 255))
+                .join(",") +
+              ")";
+            ctx.fill();
+            ctx.stroke();
+          }
+        }
+      }
+      let frame = null;
+      function draw() {
+        if (frame === null)
+          frame = requestAnimationFrame(() => {
+            frame = null;
+            paint();
+          });
+      }
+      function setAngle(mode) {
+        yaw = 0.61;
+        pitch = mode === "above" ? Math.PI / 2 : mode === "below" ? -0.62 : 0.4;
+        zoom = 1;
+        for (let k of ["angle", "above", "below"]) $(k).setAttribute("aria-pressed", k === mode);
+        if (mode === "above") yaw = 0;
+        draw();
+      }
+      function change(dx, dy) {
+        yaw += dx;
+        pitch = Math.max(-1.57, Math.min(1.57, pitch + dy));
+        for (let k of ["angle", "above", "below"]) $(k).setAttribute("aria-pressed", "false");
+        draw();
+      }
+      let touch = null;
+      canvas.onpointerdown = (e) => {
+        canvas.setPointerCapture(e.pointerId);
+        touch = [e.clientX, e.clientY];
+      };
+      canvas.onpointermove = (e) => {
+        if (touch) {
+          change((touch[0] - e.clientX) * 0.009, (e.clientY - touch[1]) * 0.009);
+          touch = [e.clientX, e.clientY];
+        }
+      };
+      canvas.onlostpointercapture = () => (touch = null);
+      canvas.onpointerup = canvas.onpointercancel = () => (touch = null);
+      function scale(q) {
+        zoom = Math.max(0.5, Math.min(3.6, zoom * q));
+        draw();
+      }
+      canvas.onkeydown = (e) => {
+        const moves = {
+          ArrowLeft: [0.15, 0],
+          ArrowRight: [-0.15, 0],
+          ArrowDown: [0, -0.12],
+          ArrowUp: [0, 0.12],
+        };
+        if (moves[e.key]) {
+          e.preventDefault();
+          change(...moves[e.key]);
+        }
+        if (e.key === "+") scale(1.2);
+        if (e.key === "-") scale(0.83);
+      };
+      $("more").onclick = () => scale(1.23);
+      $("less").onclick = () => scale(1 / 1.23);
+      $("reset").onclick = () => setAngle("angle");
+      for (let k of ["angle", "above", "below"]) $(k).onclick = () => setAngle(k);
+      $("bare").onclick = () => {
+        bare = !bare;
+        $("bare").setAttribute("aria-pressed", bare);
+        makeMesh(models[cur]);
+        draw();
+      };
+      function nameOf(m) {
+        return m.biome
+          .split(":")
+          .pop()
+          .split("_")
+          .map((w) => w[0].toUpperCase() + w.slice(1))
+          .join(" ");
+      }
+      const checked = { identical: "Exact match", geometry: "Shape matched", unchecked: "One run" };
+      function select(i) {
+        cur = i;
+        const m = models[i],
+          ref = m.source !== "Search";
+        $("rank").textContent = ref
+          ? "Community reference"
+          : "Island " + (order.indexOf(i) + 1) + " of " + models.length;
+        $("title").textContent = ref ? m.source : nameOf(m);
+        $("score").textContent = fmt(m.coreBlocks);
+        $("modelLabel").textContent = "Y " + m.min[1] + " – " + m.max[1];
+        $("stats").innerHTML = [
+          ["Size in X × Y × Z", m.dims.join(" × ")],
+          ["Median gap", fmt(m.medianGap) + " blocks"],
+          ["Largest gap", fmt(m.maxGap) + " blocks"],
+          ["Isolation", "Passed both tests"],
+          ["Repeat check", checked[m.repeat]],
+        ]
+          .map(([a, b]) => "<dt>" + a + "</dt><dd>" + b + "</dd>")
+          .join("");
+        $("seed").firstElementChild.textContent = m.seed;
+        $("tp").firstElementChild.textContent = m.view;
+        $("source").href = m.path + "/result.json";
+        $("msg").textContent =
+          m.repeat === "geometry"
+            ? "Terrain coordinates matched. Some block types or decorations changed."
+            : "Use Spectator mode before teleporting.";
+        document
+          .querySelectorAll("tbody tr")
+          .forEach((tr) => tr.classList.toggle("active", +tr.dataset.id === i));
+        makeMesh(m);
+        setAngle("angle");
+      }
+      function table() {
+        const val = $("sort").value;
+        const metric = (m) =>
+          val === "latest"
+            ? m.modified
+            : val === "top"
+              ? m.max[1]
+              : val === "near"
+                ? -Math.hypot(m.anchor[0], m.anchor[2])
+                : m[val];
+        order = models.map((_, i) => i).sort((a, b) => metric(models[b]) - metric(models[a]));
+        $("list").innerHTML = order
+          .map((i) => {
+            const m = models[i];
+            return (
+              '<tr data-id="' +
+              i +
+              '"><td><button>' +
+              (m.source === "Search" ? nameOf(m) : m.source + " • reference") +
+              "</button></td><td>" +
+              m.seed +
+              "</td><td>" +
+              fmt(m.coreBlocks) +
+              "</td><td>" +
+              m.medianGap +
+              "</td><td>" +
+              m.max[1] +
+              "</td><td>" +
+              checked[m.repeat] +
+              "</td></tr>"
+            );
+          })
+          .join("");
+        document.querySelectorAll("tbody tr").forEach(
+          (tr) =>
+            (tr.onclick = () => {
+              select(+tr.dataset.id);
+              document.querySelector(".stage").scrollIntoView({ block: "nearest" });
+            }),
+        );
+        select(order[0]);
+      }
+      for (const id of ["seed", "tp"]) {
+        const btn = $(id),
+          label = btn.lastElementChild.textContent;
+        let timer;
+        btn.onclick = async () => {
+          const text = btn.firstElementChild.textContent;
+          try {
+            await navigator.clipboard.writeText(text);
+            btn.lastElementChild.textContent = "Copied";
+          } catch {
+            let range = document.createRange();
+            range.selectNodeContents(btn.firstElementChild);
+            let s = window.getSelection();
+            s.removeAllRanges();
+            s.addRange(range);
+            btn.lastElementChild.textContent = document.execCommand("copy") ? "Copied" : "Press ⌘C";
+          }
+          clearTimeout(timer);
+          timer = setTimeout(() => (btn.lastElementChild.textContent = label), 1800);
+        };
+      }
+      $("prev").onclick = () => select(order[(order.indexOf(cur) + models.length - 1) % models.length]);
+      $("next").onclick = () => select(order[(order.indexOf(cur) + 1) % models.length]);
+      $("sort").onchange = table;
+      $("summary").textContent =
+        "Showing " +
+        models.length +
+        " of " +
+        log.eligible +
+        " qualifying islands, including the largest and most recent checks.";
+      $("runs").innerHTML = log.runs
+        .map(
+          (r) =>
+            '<a href="results/runs/' +
+            r.name +
+            '/candidates.csv">' +
+            r.name +
+            "</a> · " +
+            fmt(r.seeds) +
+            " seeds · " +
+            fmt(r.candidates) +
+            " estimates",
+        )
+        .join("<br>");
+      if (location.hash === "#latest") $("sort").value = "latest";
+      if (models.length) {
+        table();
+        new ResizeObserver(draw).observe(canvas);
+      } else {
+        document.querySelector(".stage").textContent =
+          "No qualifying islands yet. Run the search to populate the log.";
+      }
+    </script>
+  </body>
+</html>

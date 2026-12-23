@@ -1,0 +1,8 @@
+{
+  "seeds": 16384,
+  "probes": 272646144,
+  "passed": 1050247,
+  "candidates": 5561,
+  "workerSeconds": 388.379,
+  "wallSeconds": null
+}

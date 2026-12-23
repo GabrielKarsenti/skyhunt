@@ -1,0 +1,21 @@
+{
+  "seed": "8200006261",
+  "status": "reaches_y63",
+  "version": "26.3",
+  "preset": "normal",
+  "anchor": [
+    192,
+    112,
+    896
+  ],
+  "terrainBlocks": 0,
+  "connectedBlocks": 0,
+  "columns": 0,
+  "chunks": 45,
+  "diagonalContacts": 0,
+  "coreBlocks": 0,
+  "medianGap": 0,
+  "maxGap": 0,
+  "counts": {},
+  "nativeId": "a06bd1ad1520aedcc75308e42424f165242968de7be1a64ec4c8dbb3c9991fc8"
+}

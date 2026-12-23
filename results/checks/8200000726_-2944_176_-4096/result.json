@@ -1,0 +1,58 @@
+{
+  "seed": "8200000726",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:windswept_hills",
+  "anchor": [
+    -2944,
+    176,
+    -4096
+  ],
+  "min": [
+    -2968,
+    126,
+    -4144
+  ],
+  "max": [
+    -2819,
+    228,
+    -4039
+  ],
+  "terrainBlocks": 131389,
+  "connectedBlocks": 132394,
+  "columns": 4776,
+  "chunks": 44,
+  "diagonalContacts": 9,
+  "view": "/tp @s -2894 240 -4323 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 131389,
+  "medianGap": 80,
+  "maxGap": 152,
+  "counts": {
+    "acacia_leaves": 72,
+    "acacia_log": 22,
+    "birch_leaves": 55,
+    "birch_log": 5,
+    "brown_mushroom": 9,
+    "coal_ore": 1940,
+    "coarse_dirt": 963,
+    "dirt": 7089,
+    "emerald_ore": 2,
+    "glow_lichen": 37,
+    "grass_block": 2238,
+    "gravel": 2156,
+    "iron_ore": 1171,
+    "leaf_litter": 19,
+    "oak_leaves": 246,
+    "oak_log": 19,
+    "rose_bush": 14,
+    "short_grass": 140,
+    "snow": 293,
+    "stone": 115830,
+    "vine": 74
+  },
+  "sha256": "227d71201cb860a24c795eae376a05a5e551fee92e38a7b789c9c3f4095c3c82",
+  "geometrySHA256": "c85f887a2d052b6691ad0480a40d40e217de4e8fad63252a43b333facadf8ff7",
+  "nativeId": "a06bd1ad1520aedcc75308e42424f165242968de7be1a64ec4c8dbb3c9991fc8"
+}

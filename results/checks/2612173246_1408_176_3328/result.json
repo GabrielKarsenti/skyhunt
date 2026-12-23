@@ -1,0 +1,62 @@
+{
+  "seed": "2612173246",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:dark_forest",
+  "anchor": [
+    1408,
+    176,
+    3328
+  ],
+  "min": [
+    1351,
+    132,
+    3287
+  ],
+  "max": [
+    1438,
+    253,
+    3356
+  ],
+  "terrainBlocks": 101176,
+  "connectedBlocks": 108554,
+  "columns": 3620,
+  "chunks": 26,
+  "diagonalContacts": 66,
+  "view": "/tp @s 1394 265 3136 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 101176,
+  "medianGap": 92,
+  "maxGap": 164,
+  "counts": {
+    "birch_leaves": 211,
+    "birch_log": 23,
+    "brown_mushroom_block": 45,
+    "coal_ore": 1287,
+    "dandelion": 3,
+    "dark_oak_leaves": 3300,
+    "dark_oak_log": 1230,
+    "dirt": 13952,
+    "emerald_ore": 2,
+    "glow_lichen": 37,
+    "grass_block": 4200,
+    "gravel": 1670,
+    "iron_ore": 837,
+    "leaf_litter": 739,
+    "mushroom_stem": 39,
+    "oak_leaves": 1171,
+    "oak_log": 90,
+    "poppy": 5,
+    "red_mushroom_block": 152,
+    "short_grass": 76,
+    "snow": 191,
+    "spruce_leaves": 58,
+    "spruce_log": 6,
+    "stone": 79228,
+    "vine": 2
+  },
+  "sha256": "07f8e09db3382d121af3bc668e85150bb5623fe8a78aa76b222e9e04df3ad436",
+  "nativeId": "68895c07d99039226d633e5d613be1cc6ac94b54e9adf3a2be2398659617d785",
+  "geometrySHA256": "894d9476f6110e025cb0386727979d421ec10fb645a8cf6e77ecd740b7feac7c"
+}

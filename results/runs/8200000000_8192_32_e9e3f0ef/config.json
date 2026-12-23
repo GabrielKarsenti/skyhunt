@@ -1,0 +1,12 @@
+{
+  "first": 8200000000,
+  "count": 8192,
+  "automatic": false,
+  "x": 0,
+  "z": 0,
+  "radius": 4096,
+  "step": 32,
+  "factor": 92,
+  "mode": "wide",
+  "nativeId": "a06bd1ad1520aedcc75308e42424f165242968de7be1a64ec4c8dbb3c9991fc8"
+}

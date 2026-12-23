@@ -1,0 +1,56 @@
+{
+  "seed": "2612329781",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:forest",
+  "anchor": [
+    -3904,
+    112,
+    -1280
+  ],
+  "min": [
+    -3954,
+    84,
+    -1321
+  ],
+  "max": [
+    -3851,
+    214,
+    -1259
+  ],
+  "terrainBlocks": 126682,
+  "connectedBlocks": 131932,
+  "columns": 3568,
+  "chunks": 29,
+  "diagonalContacts": 9,
+  "view": "/tp @s -3903 226 -1481 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 126682,
+  "medianGap": 49,
+  "maxGap": 140,
+  "counts": {
+    "birch_leaves": 694,
+    "birch_log": 77,
+    "bush": 3,
+    "coal_ore": 1730,
+    "copper_ore": 27,
+    "dirt": 13786,
+    "emerald_ore": 13,
+    "glow_lichen": 64,
+    "grass_block": 5363,
+    "gravel": 1638,
+    "iron_ore": 966,
+    "leaf_litter": 946,
+    "lily_of_the_valley": 3,
+    "oak_leaves": 2583,
+    "oak_log": 227,
+    "short_grass": 103,
+    "snow": 548,
+    "stone": 103159,
+    "vine": 2
+  },
+  "sha256": "a4cb58d0d7eebbd5a4e612108923a156ce7a72c427d5970e31d2390f4fb73d2e",
+  "geometrySHA256": "e8b61f33188e012b00cc9b27792ed46681c204c67cc41bda04cbb14b4eff43c2",
+  "nativeId": "480e0b1d0580574751bf349383664308561b586390d18ada0de2e031f7f29a63"
+}

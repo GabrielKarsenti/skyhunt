@@ -1,0 +1,43 @@
+seed,anchor,coreBlocks,terrainBlocks,connectedBlocks,status,strictStatus,repeat,medianGap,maxGap,biome,view,source,path
+2612224967,"[-896, 144, 1280]",287490,287490,292953,detached,isolated,geometry,79,164,minecraft:windswept_savanna,/tp @s -920 250 1084 0 18,Search,results/checks/2612224967_-896_144_1280
+2612236293,"[-960, 176, 576]",281969,281969,283421,detached,isolated,geometry,93,168,minecraft:windswept_savanna,/tp @s -980 267 393 0 18,Search,results/checks/2612236293_-960_176_576
+2612284000,"[-1664, 160, 3136]",221286,221286,223631,detached,isolated,unchecked,95,167,minecraft:windswept_savanna,/tp @s -1650 245 2988 0 18,Search,results/checks/2612284000_-1664_160_3136
+2612280666,"[768, 176, -448]",219312,219312,223022,detached,isolated,unchecked,59,140,minecraft:ice_spikes,/tp @s 757 231 -620 0 18,Search,results/checks/2612280666_768_176_-448
+2612187731,"[2432, 208, -1920]",219289,219289,219715,detached,isolated,unchecked,69,160,minecraft:plains,/tp @s 2400 258 -2138 0 18,Search,results/checks/2612187731_2432_208_-1920
+2612226312,"[-64, 176, 768]",215019,215019,223148,detached,isolated,unchecked,75,160,minecraft:taiga,/tp @s -71 273 552 0 18,Search,results/checks/2612226312_-64_176_768
+2612330793,"[-256, 112, 1344]",207246,207246,207557,detached,isolated,unchecked,45,148,minecraft:plains,/tp @s -239 227 1177 0 18,Search,results/checks/2612330793_-256_112_1344
+2612232118,"[-2816, 144, 320]",204533,204533,205852,detached,isolated,unchecked,79,168,minecraft:windswept_savanna,/tp @s -2830 257 105 0 18,Search,results/checks/2612232118_-2816_144_320
+2612164108,"[384, 160, 4096]",196457,196457,196871,detached,isolated,geometry,79,152,minecraft:windswept_savanna,/tp @s 353 255 3767 0 18,Search,results/checks/2612164108_384_160_4096
+2612324340,"[-1280, 144, -1472]",194726,194726,196152,detached,isolated,unchecked,97,155,minecraft:sunflower_plains,/tp @s -1294 238 -1617 0 18,Search,results/checks/2612324340_-1280_144_-1472
+8200001285,"[832, 192, 512]",192884,192884,194144,detached,isolated,unchecked,83,176,minecraft:windswept_savanna,/tp @s 872 265 331 0 18,Search,results/checks/8200001285_832_192_512
+2612200576,"[-2816, 128, 1792]",182854,182854,185280,detached,isolated,unchecked,57,143,minecraft:windswept_savanna,/tp @s -2850 223 1586 0 18,Search,results/checks/2612200576_-2816_128_1792
+2612162123,"[2880, 176, -1088]",167904,167904,178167,detached,isolated,unchecked,93,159,minecraft:taiga,/tp @s 2878 252 -1306 0 18,Search,results/checks/2612162123_2880_176_-1088
+2612172117,"[2624, 160, 704]",148462,148462,152012,detached,isolated,unchecked,75,153,minecraft:snowy_plains,/tp @s 2619 266 512 0 18,Search,results/checks/2612172117_2624_160_704
+2612163060,"[448, 192, -3264]",144047,144047,144997,detached,isolated,unchecked,41,135,minecraft:windswept_savanna,/tp @s 454 262 -3432 0 18,Search,results/checks/2612163060_448_192_-3264
+8200007666,"[-384, 128, 3776]",139046,139046,139614,detached,isolated,unchecked,49,140,minecraft:windswept_savanna,/tp @s -357 219 3637 0 18,Search,results/checks/8200007666_-384_128_3776
+2612171077,"[-1088, 128, -1856]",136499,136499,137919,detached,isolated,unchecked,56,132,minecraft:windswept_savanna,/tp @s -1103 217 -2028 0 18,Search,results/checks/2612171077_-1088_128_-1856
+8200000726,"[-2944, 176, -4096]",131389,131389,132394,detached,isolated,unchecked,80,152,minecraft:windswept_hills,/tp @s -2894 240 -4323 0 18,Search,results/checks/8200000726_-2944_176_-4096
+2612165839,"[-3072, 160, 576]",130090,130090,130809,detached,isolated,unchecked,65,112,minecraft:windswept_savanna,/tp @s -3041 232 403 0 18,Search,results/checks/2612165839_-3072_160_576
+2612318255,"[-2560, 160, -1152]",129815,129815,130619,detached,isolated,unchecked,71,168,minecraft:windswept_savanna,/tp @s -2540 254 -1350 0 18,Search,results/checks/2612318255_-2560_160_-1152
+2612329910,"[264, 152, -2708]",129759,129759,130746,detached,isolated,unchecked,53,136,minecraft:windswept_savanna,/tp @s 259 233 -2901 0 18,Search,results/checks/2612329910_264_152_-2708
+2612170670,"[-2752, 144, -3456]",129512,129512,131206,detached,isolated,unchecked,51,80,minecraft:windswept_savanna,/tp @s -2791 183 -3664 0 18,Search,results/checks/2612170670_-2752_144_-3456
+2612329781,"[-3904, 112, -1280]",126682,126682,131932,detached,isolated,unchecked,49,140,minecraft:forest,/tp @s -3903 226 -1481 0 18,Search,results/checks/2612329781_-3904_112_-1280
+2612169369,"[-3264, 160, 1280]",124276,124276,125850,detached,isolated,unchecked,48,113,minecraft:windswept_savanna,/tp @s -3228 212 1012 0 18,Search,results/checks/2612169369_-3264_160_1280
+2612166275,"[3328, 144, 2880]",117604,117604,124456,detached,isolated,unchecked,58,124,minecraft:forest,/tp @s 3330 227 2721 0 18,Search,results/checks/2612166275_3328_144_2880
+8200002474,"[-1536, 176, 32]",112407,112407,113687,detached,isolated,unchecked,67,138,minecraft:windswept_savanna,/tp @s -1528 265 -93 0 18,Search,results/checks/8200002474_-1536_176_32
+8200002393,"[3680, 144, -2272]",111452,111452,112323,detached,isolated,unchecked,37,88,minecraft:windswept_savanna,/tp @s 3712 198 -2465 0 18,Search,results/checks/8200002393_3680_144_-2272
+8200002393,"[3712, 144, -2304]",111452,111452,112323,detached,isolated,unchecked,37,88,minecraft:windswept_savanna,/tp @s 3712 198 -2465 0 18,Search,results/checks/8200002393_3712_144_-2304
+8200006987,"[2176, 176, 2816]",105676,105676,106215,detached,isolated,unchecked,93,157,minecraft:forest,/tp @s 2220 252 2682 0 18,Search,results/checks/8200006987_2176_176_2816
+8200003275,"[-1152, 128, -960]",103645,103645,104372,detached,isolated,unchecked,52,97,minecraft:plains,/tp @s -1145 223 -1108 0 18,Search,results/checks/8200003275_-1152_128_-960
+2612167877,"[2816, 144, -960]",102793,102793,103729,detached,isolated,unchecked,56,135,minecraft:old_growth_birch_forest,/tp @s 2825 212 -1091 0 18,Search,results/checks/2612167877_2816_144_-960
+2612173246,"[1408, 176, 3328]",101176,101176,108554,detached,isolated,unchecked,92,164,minecraft:dark_forest,/tp @s 1394 265 3136 0 18,Search,results/checks/2612173246_1408_176_3328
+2612167530,"[-1152, 128, 1024]",98735,98735,99374,detached,isolated,unchecked,63,120,minecraft:windswept_savanna,/tp @s -1138 220 866 0 18,Search,results/checks/2612167530_-1152_128_1024
+8200001234,"[3840, 160, 2176]",77630,77630,84795,detached,isolated,unchecked,84,142,minecraft:dappled_forest,/tp @s 3855 221 2003 0 18,Search,results/checks/8200001234_3840_160_2176
+2612160803,"[3904, 144, -960]",62140,62140,64311,detached,isolated,unchecked,75,104,minecraft:windswept_savanna,/tp @s 3934 204 -1147 0 18,Search,results/checks/2612160803_3904_144_-960
+2612160440,"[2112, 176, -1792]",60779,60780,61826,detached,isolated,unchecked,86,119,minecraft:windswept_savanna,/tp @s 2097 215 -1936 0 18,Search,results/checks/2612160440_2112_176_-1792
+11297487,"[80, 112, 160]",42821,42829,44644,detached,isolated,unchecked,44,112,minecraft:old_growth_pine_taiga,/tp @s 97 204 14 0 18,Taiga Cove,results/checks/11297487_80_112_160
+-214726972146453730,"[-32, 240, 16]",23033,23033,24541,detached,isolated,unchecked,157,181,minecraft:plains,/tp @s -7 270 -108 0 18,Aether Village,results/checks/-214726972146453730_-32_240_16
+2612329910,"[256, 128, -2688]",0,0,0,empty_anchor,,unchecked,0,0,,,Search,results/checks/2612329910_256_128_-2688
+8200006261,"[128, 112, 864]",0,0,0,reaches_y63,,unchecked,0,0,,,Search,results/checks/8200006261_128_112_864
+8200006261,"[192, 112, 896]",0,0,0,reaches_y63,,unchecked,0,0,,,Search,results/checks/8200006261_192_112_896
+8200006509,"[3072, 112, 736]",0,0,0,reaches_y63,,unchecked,0,0,,,Search,results/checks/8200006509_3072_112_736

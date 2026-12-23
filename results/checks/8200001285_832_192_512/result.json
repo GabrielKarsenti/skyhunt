@@ -1,0 +1,53 @@
+{
+  "seed": "8200001285",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:windswept_savanna",
+  "anchor": [
+    832,
+    192,
+    512
+  ],
+  "min": [
+    812,
+    120,
+    494
+  ],
+  "max": [
+    932,
+    253,
+    605
+  ],
+  "terrainBlocks": 192884,
+  "connectedBlocks": 194144,
+  "columns": 6993,
+  "chunks": 47,
+  "diagonalContacts": 9,
+  "view": "/tp @s 872 265 331 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 192884,
+  "medianGap": 83,
+  "maxGap": 176,
+  "counts": {
+    "acacia_leaves": 562,
+    "acacia_log": 76,
+    "andesite": 6,
+    "coal_ore": 3301,
+    "coarse_dirt": 3133,
+    "dandelion": 5,
+    "dirt": 13937,
+    "glow_lichen": 72,
+    "grass_block": 2705,
+    "gravel": 2650,
+    "iron_ore": 1577,
+    "oak_leaves": 264,
+    "oak_log": 23,
+    "poppy": 6,
+    "short_grass": 252,
+    "stone": 165575
+  },
+  "sha256": "ce92a54d22258c2685300865d585406cbe6a419215cc882f02215a09b433cb37",
+  "geometrySHA256": "3ca3353c4a77797823f27b7073d1175440a7a5c9a36b9972bed3e896d8934812",
+  "nativeId": "a06bd1ad1520aedcc75308e42424f165242968de7be1a64ec4c8dbb3c9991fc8"
+}

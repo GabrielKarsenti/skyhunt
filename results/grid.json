@@ -1,0 +1,108 @@
+{
+  "first": "20261216000",
+  "count": 2048,
+  "radius": 4096,
+  "matchedBy": "seed and coarse bounding box",
+  "steps": {
+    "64": {
+      "candidates": 719,
+      "wallSeconds": 3.589,
+      "workerSeconds": 10.253,
+      "10000": {
+        "candidates": 188,
+        "matched16": 188,
+        "perWorkerMinute": 1100.17
+      },
+      "50000": {
+        "candidates": 19,
+        "matched16": 19,
+        "perWorkerMinute": 111.19
+      },
+      "100000": {
+        "candidates": 3,
+        "matched16": 3,
+        "perWorkerMinute": 17.56
+      },
+      "150000": {
+        "candidates": 0,
+        "matched16": 0,
+        "perWorkerMinute": 0.0
+      }
+    },
+    "48": {
+      "candidates": 1195,
+      "wallSeconds": 6.362,
+      "workerSeconds": 18.163,
+      "10000": {
+        "candidates": 318,
+        "matched16": 318,
+        "perWorkerMinute": 1050.49
+      },
+      "50000": {
+        "candidates": 28,
+        "matched16": 28,
+        "perWorkerMinute": 92.5
+      },
+      "100000": {
+        "candidates": 3,
+        "matched16": 3,
+        "perWorkerMinute": 9.91
+      },
+      "150000": {
+        "candidates": 0,
+        "matched16": 0,
+        "perWorkerMinute": 0.0
+      }
+    },
+    "32": {
+      "candidates": 2614,
+      "wallSeconds": 10.402,
+      "workerSeconds": 30.1,
+      "10000": {
+        "candidates": 640,
+        "matched16": 640,
+        "perWorkerMinute": 1275.75
+      },
+      "50000": {
+        "candidates": 42,
+        "matched16": 42,
+        "perWorkerMinute": 83.72
+      },
+      "100000": {
+        "candidates": 4,
+        "matched16": 4,
+        "perWorkerMinute": 7.97
+      },
+      "150000": {
+        "candidates": 0,
+        "matched16": 0,
+        "perWorkerMinute": 0.0
+      }
+    },
+    "16": {
+      "candidates": 7773,
+      "wallSeconds": 29.816,
+      "workerSeconds": 86.609,
+      "10000": {
+        "candidates": 1032,
+        "matched16": 1032,
+        "perWorkerMinute": 714.94
+      },
+      "50000": {
+        "candidates": 43,
+        "matched16": 43,
+        "perWorkerMinute": 29.79
+      },
+      "100000": {
+        "candidates": 4,
+        "matched16": 4,
+        "perWorkerMinute": 2.77
+      },
+      "150000": {
+        "candidates": 0,
+        "matched16": 0,
+        "perWorkerMinute": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "seed": "2612330793",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:plains",
+  "anchor": [
+    -256,
+    112,
+    1344
+  ],
+  "min": [
+    -277,
+    98,
+    1324
+  ],
+  "max": [
+    -201,
+    215,
+    1394
+  ],
+  "terrainBlocks": 207246,
+  "connectedBlocks": 207557,
+  "columns": 3565,
+  "chunks": 28,
+  "diagonalContacts": 1,
+  "view": "/tp @s -239 227 1177 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 207246,
+  "medianGap": 45,
+  "maxGap": 148,
+  "counts": {
+    "andesite": 818,
+    "coal_ore": 3300,
+    "coarse_dirt": 1560,
+    "dirt": 9177,
+    "glow_lichen": 39,
+    "granite": 93,
+    "grass_block": 1578,
+    "gravel": 2831,
+    "iron_ore": 1478,
+    "oak_leaves": 111,
+    "oak_log": 11,
+    "short_grass": 146,
+    "stone": 186411,
+    "tall_grass": 4
+  },
+  "sha256": "2db8363a966c538ac7f72dbb4db5e98a4c7b2dd8499da7b7047e4f1a8b670bde",
+  "geometrySHA256": "bd0962927f41c563e72281737499d0b455ad439a26bed09041634f96d750e199",
+  "nativeId": "480e0b1d0580574751bf349383664308561b586390d18ada0de2e031f7f29a63"
+}

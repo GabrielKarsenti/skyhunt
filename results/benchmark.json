@@ -1,0 +1,80 @@
+{
+  "first": "20261216000",
+  "count": 256,
+  "radius": 4096,
+  "factor": 0.92,
+  "step": 64,
+  "seconds": {
+    "reference": [
+      3.8122,
+      3.6883,
+      4.5628
+    ],
+    "fast": [
+      1.6387,
+      1.6248,
+      1.7543
+    ],
+    "wide": [
+      1.3682,
+      1.3238,
+      1.2896
+    ],
+    "switch": [
+      5.0743,
+      5.3424,
+      4.7406
+    ]
+  },
+  "median": {
+    "reference": 3.8122,
+    "fast": 1.6387,
+    "wide": 1.3238,
+    "switch": 5.0743
+  },
+  "candidates": {
+    "reference": 118,
+    "fast": 118,
+    "wide": 118,
+    "switch": 118
+  },
+  "sharedWithReference": {
+    "reference": 118,
+    "fast": 118,
+    "wide": 118,
+    "switch": 118
+  },
+  "rawOutputSha256": {
+    "reference": "42896b587a9734dcbd75d80f12cd2f1d61c901f5e137b28a81813b26707cec93",
+    "fast": "42896b587a9734dcbd75d80f12cd2f1d61c901f5e137b28a81813b26707cec93",
+    "wide": "42896b587a9734dcbd75d80f12cd2f1d61c901f5e137b28a81813b26707cec93",
+    "switch": "42896b587a9734dcbd75d80f12cd2f1d61c901f5e137b28a81813b26707cec93"
+  },
+  "sensitivity": [
+    {
+      "minEstimate": 512,
+      "fine": 1083,
+      "alsoAt64": 118
+    },
+    {
+      "minEstimate": 10000,
+      "fine": 152,
+      "alsoAt64": 36
+    },
+    {
+      "minEstimate": 25000,
+      "fine": 30,
+      "alsoAt64": 11
+    },
+    {
+      "minEstimate": 50000,
+      "fine": 6,
+      "alsoAt64": 3
+    },
+    {
+      "minEstimate": 100000,
+      "fine": 1,
+      "alsoAt64": 0
+    }
+  ]
+}

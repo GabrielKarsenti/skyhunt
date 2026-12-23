@@ -1,0 +1,58 @@
+{
+  "seed": "2612226312",
+  "status": "detached",
+  "version": "26.3",
+  "preset": "normal",
+  "biome": "minecraft:taiga",
+  "anchor": [
+    -64,
+    176,
+    768
+  ],
+  "min": [
+    -113,
+    99,
+    744
+  ],
+  "max": [
+    -29,
+    261,
+    835
+  ],
+  "terrainBlocks": 215019,
+  "connectedBlocks": 223148,
+  "columns": 4214,
+  "chunks": 34,
+  "diagonalContacts": 12,
+  "view": "/tp @s -71 273 552 0 18",
+  "strictStatus": "isolated",
+  "coreBlocks": 215019,
+  "medianGap": 75,
+  "maxGap": 160,
+  "counts": {
+    "brown_mushroom": 6,
+    "coal_ore": 2782,
+    "copper_ore": 4,
+    "dandelion": 1,
+    "dirt": 17601,
+    "fern": 23,
+    "glow_lichen": 57,
+    "granite": 157,
+    "grass_block": 5560,
+    "gravel": 2742,
+    "iron_ore": 2021,
+    "large_fern": 124,
+    "leaf_litter": 35,
+    "oak_leaves": 238,
+    "oak_log": 15,
+    "poppy": 6,
+    "short_grass": 7,
+    "snow": 3499,
+    "spruce_leaves": 3702,
+    "spruce_log": 416,
+    "stone": 184152
+  },
+  "sha256": "9c3fba1b67f54971406828e6776080cf7f15e6cf2e14a9e816bef8295425da1b",
+  "geometrySHA256": "6623d5138c446a6be9e2602eaf0d8f3d9f2625ecf1ff9c1e1a14a0b80809664f",
+  "nativeId": "480e0b1d0580574751bf349383664308561b586390d18ada0de2e031f7f29a63"
+}
